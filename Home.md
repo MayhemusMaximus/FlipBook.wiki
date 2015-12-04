@@ -1,0 +1,2 @@
+Welcome to the FlipBook wiki!
+This project was started as a method of providing my son with a way to create short animation sequences.  As a game development enthusiast I quickly realized how I could use this project for my own creation of sprite sheets.  Although, it is not quite to that point yet, and I'm taking a break from it for a little while to focus my efforts elsewhere, it is a pretty good starting point and works for creating/displaying the animation sequences I set out to do for my son.
